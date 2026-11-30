@@ -1,74 +1,59 @@
-# Rex Casinto
-### Full-Stack App Developer | AI-Assisted Mobile Apps & Digital Products
+<div align="center">
 
-I build mobile applications and digital products using modern development tools, AI-assisted coding workflows, and backend technologies.
+# Rex Casinto — Portfolio
 
-I turn ideas into functional applications — from UI design and app development to database integration, authentication, APIs, and deployment preparation.
+**Full-stack mobile app developer · React Native · Expo · Supabase**
+South Cotabato, Philippines · Open to remote & freelance work
 
-## 🚀 Featured Projects
+📫 [racasinto@gmail.com](mailto:racasinto@gmail.com) · 💼 [OnlineJobs.ph profile](https://www.onlinejobs.ph/jobseekers/info/1547126) · 🐙 [GitHub](https://github.com/racasinto-hash)
 
-### 🧡 ORANGE RIDER
-A local pickup and delivery platform designed to connect customers, riders, and merchants.
-
-**Tech Stack:**
-- React Native
-- Expo
-- TypeScript
-- Supabase
-- PostgreSQL
-- GPS & Maps Integration
-- Authentication
-- Realtime features
-
-**Key Features:**
-- Customer, Rider, and Merchant functionality
-- Pickup and delivery ordering
-- GPS-based location features
-- Order management
-- Realtime messaging
-- Push notifications
-- Admin management tools
-- Database security and access policies
+</div>
 
 ---
 
-### 💛 VELMORA
-A mobile dating platform built with a modern interface and profile-based discovery functionality.
+## 📂 Projects
 
-**Tech Stack:**
-- React Native
-- Expo
-- TypeScript
-- Supabase
-
-**Project Focus:**
-- Mobile UI development
-- User profiles
-- Authentication
-- Database integration
-- Interactive application features
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| 🧡 **[ORANGE RIDER](https://github.com/racasinto-hash/orange-rider-portfolio)** | Pick-up & delivery platform — customer, rider & merchant app + web admin/dispatch portal | React Native, Expo, TypeScript, Supabase, Vite, Vercel | Google Play closed testing |
+| 💛 **VELMORA** | Dating & community mobile app — auth, profiles, discovery, filtering | React Native, Expo, TypeScript, Supabase | In development (private) |
 
 ---
 
-## 🛠️ Development Skills
+## 🧡 Featured: ORANGE RIDER
 
-- AI-Assisted Software Development
-- Mobile App Development
-- React Native
-- Expo
-- TypeScript / JavaScript
-- Supabase
-- PostgreSQL
-- REST API Integration
-- Git & GitHub
-- UI/UX Implementation
-- Application Debugging
-- App Deployment Preparation
+<p align="center">
+  <img src="https://github.com/racasinto-hash/orange-rider-portfolio/raw/main/CUSTOMER-DASHBOARD.jfif" width="180" alt="Customer home" />
+  <img src="https://github.com/racasinto-hash/orange-rider-portfolio/raw/main/BOOKING%20SCREEN.jfif" width="180" alt="Booking" />
+  <img src="https://github.com/racasinto-hash/orange-rider-portfolio/raw/main/MERCAHNT%20DASHBOARD.jfif" width="180" alt="Merchant dashboard" />
+</p>
 
-## 🤖 AI Development Workflow
+<p align="center">
+  <img src="https://github.com/racasinto-hash/orange-rider-portfolio/raw/main/admin%20dashboard.PNG" width="720" alt="Admin control center" />
+</p>
 
-I use AI-powered development tools to accelerate development, troubleshoot issues, prototype features, improve code, and turn product concepts into working applications.
+- Route-based automatic fares using real road distance (OpenStreetMap / OSRM)
+- Four user roles on one Supabase backend, secured with Row Level Security
+- Admin & dispatch portal deployed on Vercel
+- Crash reporting with Firebase Crashlytics; in Google Play closed testing
 
-## 📫 Contact
+**[→ Full case study, features & screenshots](https://github.com/racasinto-hash/orange-rider-portfolio)**
 
-Available for remote opportunities, freelance projects, and collaborations involving mobile apps and digital products.
+---
+
+## 🛠️ Skills
+
+**Mobile:** React Native, Expo, TypeScript, JavaScript
+**Backend:** Supabase, PostgreSQL, Row Level Security, Auth, Storage
+**Web:** Vite, Vercel
+**Maps:** Leaflet, OpenStreetMap, OSRM routing
+**Release:** Google Play Console, Firebase Crashlytics
+**Workflow:** Git & GitHub, AI-assisted development
+
+---
+
+## 🤝 Work With Me
+
+I build mobile apps end-to-end — from database design to Play Store release. Available for remote roles and freelance projects.
+
+📫 **[racasinto@gmail.com](mailto:racasinto@gmail.com)**
