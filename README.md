@@ -44,18 +44,12 @@ South Cotabato, Philippines · Open to remote & freelance work
 
 ## 🛠️ Skills
 
-**Mobile:** 
-React Native, Expo, TypeScript, JavaScript
-**Backend:** 
-Supabase, PostgreSQL, Row Level Security, Auth, Storage
-**Web:** 
-Vite, Vercel
-**Maps:** 
-Leaflet, OpenStreetMap, OSRM routing
-**Release:** 
-Google Play Console, Firebase Crashlytics
-**Workflow:** 
-Git & GitHub, AI-assisted development
+- **Mobile:** React Native, Expo, TypeScript, JavaScript
+- **Backend:** Supabase, PostgreSQL, Row Level Security, Auth, Storage
+- **Web:** Vite, Vercel
+- **Maps:** Leaflet, OpenStreetMap, OSRM routing
+- **Release:** Google Play Console, Firebase Crashlytics
+- **Workflow:** Git & GitHub, AI-assisted development
 
 ---
 
