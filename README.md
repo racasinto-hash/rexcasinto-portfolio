@@ -3,6 +3,7 @@
 # Rex Casinto — Portfolio
 
 **Full-stack mobile app developer · React Native · Expo · Supabase**
+
 South Cotabato, Philippines · Open to remote & freelance work
 
 📫 [racasinto@gmail.com](mailto:racasinto@gmail.com) · 💼 [OnlineJobs.ph profile](https://www.onlinejobs.ph/jobseekers/info/1547126) · 🐙 [GitHub](https://github.com/racasinto-hash)
@@ -43,12 +44,18 @@ South Cotabato, Philippines · Open to remote & freelance work
 
 ## 🛠️ Skills
 
-**Mobile:** React Native, Expo, TypeScript, JavaScript
-**Backend:** Supabase, PostgreSQL, Row Level Security, Auth, Storage
-**Web:** Vite, Vercel
-**Maps:** Leaflet, OpenStreetMap, OSRM routing
-**Release:** Google Play Console, Firebase Crashlytics
-**Workflow:** Git & GitHub, AI-assisted development
+**Mobile:** 
+React Native, Expo, TypeScript, JavaScript
+**Backend:** 
+Supabase, PostgreSQL, Row Level Security, Auth, Storage
+**Web:** 
+Vite, Vercel
+**Maps:** 
+Leaflet, OpenStreetMap, OSRM routing
+**Release:** 
+Google Play Console, Firebase Crashlytics
+**Workflow:** 
+Git & GitHub, AI-assisted development
 
 ---
 
